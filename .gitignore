@@ -222,6 +222,7 @@ __marimo__/
 ### Project specific ###
 data/
 .DS_Store
+*_ui.py
 
 # DrawIO temporary files
 *.dtmp
