@@ -13,3 +13,5 @@ class Streamer(ExtensionBase, Ui_widget_streamer):
     def __init__(self, parent=None):
         super().__init__(parent)
         self.setupUi(self)
+
+        self.logger.info('streamer starting')

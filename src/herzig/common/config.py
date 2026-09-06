@@ -11,10 +11,10 @@ from pathlib import Path
 
 def load_config(module_dir: str | Path) -> dict:
     """Load config.json from the given module directory"""
-    path = Path(module_dir) / "config.json"
+    path = Path(module_dir) / 'config.json'
     if not path.exists():
         return {}
-    with open(path, "r") as f:
+    with open(path, 'r') as f:
         return json.load(f)
 
 def write_config():
