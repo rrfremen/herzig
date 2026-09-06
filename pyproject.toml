@@ -1,0 +1,15 @@
+[project]
+name = "herzig"
+version = "0.0.1"
+author = "URR"
+requires-python = ">=3.13"
+dependencies = [
+    "PySide6>=6.11.1",
+    "numpy>=2.5.1",
+    "pyqtgraph>=0.14.0",
+    "scipy>=1.18.0",
+    "wfdb>=4.3.1"
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
